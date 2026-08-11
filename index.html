@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المهندسة مرام محمود | دروس برمجة أونلاين لطلاب البكالوريا</title>
+  <meta name="description"
+    content="اتعلم البرمجة صح مع المهندسة مرام محمود. دروس برمجة أونلاين مبسطة ومخصصة لطلاب البكالوريا من الصفر وحتى الاحتراف.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+          </svg>
+        </div>
+        <div>
+          <span>المهندسة مرام محمود</span>
+          <span class="brand-badge">دروس أونلاين</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link active">الرئيسية</a></li>
+          <li><a href="faq.html" class="nav-link">الأسئلة الشائعة</a></li>
+          <li><a href="#contact" class="nav-link">تواصل معي</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="#contact" class="btn btn-primary" style="padding: 0.6rem 1.25rem; font-size: 0.95rem;">احجز حصتك</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="فتح القائمة">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-nav-overlay" id="mobileNav">
+    <a href="index.html" class="nav-link active">الرئيسية</a>
+    <a href="faq.html" class="nav-link">الأسئلة الشائعة</a>
+    <a href="#contact" class="nav-link">تواصل معي</a>
+    <a href="#contact" class="btn btn-primary" style="margin-top: 1rem;">احجز حصتك الآن</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-tag">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polygon
+              points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+            </polygon>
+          </svg>
+          خاص لطلاب البكالوريا
+        </div>
+        <h1 class="hero-title">
+          اتعلم البرمجة صح مع <br>
+          <span class="gradient-text">المهندسة مرام محمود</span>
+        </h1>
+        <h2 class="hero-subtitle">دروس برمجة أونلاين لطلاب البكالوريا</h2>
+        <p class="hero-text">
+          البرمجة جديدة عليك؟ خايف منها لأنها أول مرة تدخل ضمن مواد الثانوية؟ متخافش — هنبدأ معاك من الصفر ونخلي البرمجة
+          أبسط وأوضح.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">
+            <span>احجز حصتك الآن</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <span>تواصل معي</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Visual Graphic Illustration -->
+      <div class="hero-visual">
+        <div class="hero-card-box">
+          <div
+            style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.25rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.75rem;">
+            <div style="display: flex; gap: 6px;">
+              <span style="width: 12px; height: 12px; border-radius: 50%; background: #ff5f56;"></span>
+              <span style="width: 12px; height: 12px; border-radius: 50%; background: #ffbd2e;"></span>
+              <span style="width: 12px; height: 12px; border-radius: 50%; background: #27c93f;"></span>
+            </div>
+            <span
+              style="font-family: monospace; font-size: 0.85rem; color: var(--accent-cyan-light);">Baccalaureate_Code.py</span>
+          </div>
+
+          <div
+            style="font-family: 'Fira Code', monospace; font-size: 0.95rem; line-height: 1.9; color: var(--text-body);">
+            <p><span style="color: var(--accent-purple);">def</span> <span
+                style="color: var(--accent-cyan);">learn_programming</span>():</p>
+            <p style="padding-right: 1.5rem;"><span style="color: var(--accent-amber);">student_level</span> = <span
+                style="color: var(--accent-emerald);">"من الصفر"</span></p>
+            <p style="padding-right: 1.5rem;"><span style="color: var(--accent-amber);">understanding</span> = <span
+                style="color: var(--accent-cyan);">True</span></p>
+            <p style="padding-right: 1.5rem;"><span style="color: var(--accent-purple);">if</span> understanding:</p>
+            <p style="padding-right: 3rem; color: var(--accent-emerald);"><span style="color: #fff;">return</span> "نجاح
+              بثقة وفهم إمكاناتك 🚀"</p>
+          </div>
+
+          <div
+            style="margin-top: 1.75rem; padding: 1rem; background: rgba(6, 182, 212, 0.08); border-radius: var(--radius-sm); border-right: 3px solid var(--accent-cyan); display: flex; align-items: center; gap: 12px;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-cyan)" stroke-width="2">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+            <span style="font-size: 0.95rem; font-weight: 700; color: var(--text-main);">حصص تفاعلية أونلاين مخصصة
+              لك!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Learn With Me Section -->
+  <section class="why-section" id="why">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">لماذا هذه الدورة؟</span>
+        <h2 class="section-title">ليه تتعلم البرمجة معايا؟</h2>
+        <p class="section-desc">منهجية مبسطة تضمن لك استيعاب المادة وتحقيق أعلى الدرجات بثقة وتطبيق عملي.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Card 1 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+          </div>
+          <h3 class="feature-title">شرح بسيط وواضح</h3>
+          <p class="feature-text">نفهم الفكرة الأول، وبعدها نكتب الكود.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </div>
+          <h3 class="feature-title">تطبيق عملي</h3>
+          <p class="feature-text">مش حفظ وبس — هتطبق وتحل بنفسك.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+          </div>
+          <h3 class="feature-title">متابعة ومراجعة</h3>
+          <p class="feature-text">نتابع مستواك ونراجع معاك خطوة بخطوة.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+            </svg>
+          </div>
+          <h3 class="feature-title">حصص أونلاين</h3>
+          <p class="feature-text">اتعلم من البيت بسهولة وفي بيئة مريحة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Baccalaureate Section -->
+  <section class="bac-section">
+    <div class="container">
+      <div class="bac-box">
+        <div class="bac-grid">
+          <div>
+            <span class="section-tag">طلاب الثانوية والبكالوريا</span>
+            <h2 class="bac-title">البرمجة جديدة عليك؟ <span class="gradient-text">متخافش!</span></h2>
+            <p class="bac-text">
+              مش لازم تكون فاهم برمجة من قبل. هنبدأ معاك من الصفر، نفهم الأساسيات، ونبني مهاراتك خطوة بخطوة لحد ما
+              تتعامل مع البرمجة بثقة.
+            </p>
+
+            <div class="bac-highlights">
+              <div class="bac-highlight-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>بدء التعلم من الصفر المطلق وبأسلوب تدريجي مريح</span>
+              </div>
+              <div class="bac-highlight-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>التركيز على الفهم البرمجي والتحليل المنطقي للمسائل</span>
+              </div>
+              <div class="bac-highlight-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>تهيئة كاملة للامتحانات والتطبيقات المطلوبة في البكالوريا</span>
+              </div>
+            </div>
+          </div>
+
+          <div style="text-align: center;">
+            <div
+              style="background: rgba(6, 182, 212, 0.05); border: 1px dashed var(--border-glow); border-radius: var(--radius-lg); padding: 2.5rem 1.5rem; position: relative;">
+              <svg width="90" height="90" viewBox="0 0 24 24" fill="none" stroke="var(--accent-cyan)" stroke-width="1.5"
+                style="margin-bottom: 1rem;">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                <polyline points="10 9 12 11 10 13"></polyline>
+                <line x1="14" y1="13" x2="16" y2="13"></line>
+              </svg>
+              <h3 style="font-size: 1.4rem; color: var(--text-main); margin-bottom: 0.5rem;">منهج مبسط ومتكامل</h3>
+              <p style="color: var(--text-muted); font-size: 0.95rem;">مصمم خصيصاً ليناسب طلاب البكالوريا ويحول الخوف من
+                البرمجة إلى شغف ونجاح.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="section-header" style="margin-bottom: 2.5rem;">
+        <span class="section-tag">تعرّف على معلمتك</span>
+        <h2 class="section-title">نبذة عني</h2>
+      </div>
+
+      <div class="about-card">
+        <div class="about-avatar-box">
+          👩‍💻
+        </div>
+
+        <div class="about-content">
+          <h3>المهندسة مرام محمود</h3>
+          <span class="about-tagline">مهندسة برمجيات ومعلمة مادة البرمجة</span>
+
+          <p class="about-text">
+            خريجة كلية حاسبات ومعلومات، ومهتمة بتبسيط البرمجة وتقديمها للطلاب بطريقة عملية وسهلة.
+          </p>
+
+          <div class="about-quote">
+            "هدفي إنك تفهم البرمجة بجد، مش تحفظ الكود وخلاص."
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final Call To Action & Contact Section -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <h2 class="contact-title">جاهز تبدأ؟ 🚀</h2>
+        <p class="contact-text">
+          ابدأ رحلتك في البرمجة من دلوقتي وخلي الفهم أول خطوة في نجاحك.
+        </p>
+
+        <!-- Contact Action Buttons (WhatsApp & Email) -->
+        <div class="contact-buttons-grid">
+          <!-- WhatsApp Button -->
+          <a href="#" data-contact-type="whatsapp" class="btn btn-whatsapp">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+              </path>
+            </svg>
+            <span>واتساب</span>
+          </a>
+
+          <!-- Email Button -->
+          <a href="#" data-contact-type="email" class="btn btn-email">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <span>إيميل</span>
+          </a>
+        </div>
+
+        <!-- Contact Details Box -->
+        <div class="placeholder-notice">
+          <strong>بيانات التواصل المباشر:</strong><br>
+          واتساب: <code>201003492430</code> |
+          إيميل: <code>marammahmoud9090@gmail.com</code>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <strong style="color: var(--text-main); font-size: 1.1rem;">المهندسة مرام محمود</strong> — دروس برمجة أونلاين
+        لطلاب البكالوريا
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="faq.html">الأسئلة الشائعة</a></li>
+        <li><a href="#contact">تواصل معي</a></li>
+      </ul>
+      <div>
+        © جميع الحقوق محفوظة — المهندسة مرام محمود
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
